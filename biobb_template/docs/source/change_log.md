@@ -1,5 +1,14 @@
 # Biobb Template changelog
 
+## What's new in version [5.4.0](https://github.com/bioexcel/biobb_template/releases/tag/v5.4.0)?
+
+### Changes
+
+* [UPDATE] Update to biobb_common 5.4.0: the `template` and `template_container` blocks show the new layout of a block, a constructor that calls `super().__init__(**locals())`, a `run()` method with the command and `template = launcher(Template)` at the end of the module. `BiobbObject.launch()` does the checks, the restart, the staging, the copy of the outputs and the cleanup.
+* [UPDATE] `template`: the command is a list of arguments on the staged file names and runs inside the sandbox. The block shows the optional `prepare()` method and the `custom_flags` of the command line.
+* [UPDATE] `template_container`: the container properties are documented with their real defaults, and `input_file_path2` is optional, as in `template`.
+* [UPDATE] Python 3.11 to 3.13.
+
 ## What's new in version [5.2.0](https://github.com/bioexcel/biobb_amber/releases/tag/v5.2.0)?
 
 ### Changes

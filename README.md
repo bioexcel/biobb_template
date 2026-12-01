@@ -29,7 +29,7 @@ The latest documentation of this package can be found in our readthedocs site:
 [latest API documentation](http://biobb-template.readthedocs.io/en/latest/).
 
 ## Version
-v5.2.0 2025.2
+v5.4.0 2026.2
 
 ## Installation
 
