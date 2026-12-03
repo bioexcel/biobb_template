@@ -23,7 +23,8 @@ setuptools.setup(
     python_requires='>=3.11',
     entry_points={
         "console_scripts": [
-            "template = biobb_template.template.template:Template.main"
+            "template = biobb_template.template.template:Template.main",
+            "template_container = biobb_template.template.template_container:TemplateContainer.main"
         ]
     },
     classifiers=(

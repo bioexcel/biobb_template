@@ -125,7 +125,25 @@ Command:
 ```python
 template_container -h
 ```
-    /bin/sh: 1: template_container: not found
+    usage: template_container [-h] [-c CONFIG] --input_file_path1 INPUT_FILE_PATH1 [--input_file_path2 INPUT_FILE_PATH2] -o OUTPUT_FILE_PATH
+    
+    Short description for the template container module in Restructured Text (reST) syntax. Mandatory.
+    Long description for the template container module in Restructured Text (reST) syntax. Optional.
+    
+    options:
+      -h, --help            show this help message and exit
+      -c CONFIG, --config CONFIG
+                            This file can be a YAML file, JSON file or JSON string
+    
+    required arguments:
+      --input_file_path1 INPUT_FILE_PATH1
+                            Description for the first input file path. Accepted formats: top.
+      -o OUTPUT_FILE_PATH, --output_file_path OUTPUT_FILE_PATH
+                            Description for the output file path. Accepted formats: zip.
+    
+    optional arguments:
+      --input_file_path2 INPUT_FILE_PATH2
+                            Description for the second input file path (optional). Accepted formats: dcd.
 ### I / O Arguments
 Syntax: input_argument (datatype) : Definition
 
